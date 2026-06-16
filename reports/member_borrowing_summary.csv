@@ -1,0 +1,11 @@
+member_id,member_name,email,borrow_count,reservation_count,total_fines
+9,James Jones,jamesjones@example.com,1,1,5.50
+8,Sarah Williams,sarahwilliams@example.com,1,1,4.00
+6,Emily Johnson,emilyjohnson@example.com,1,1,3.50
+2,Jane Doe,janedoe@example.com,1,1,3.00
+1,John Doe,johndoe@example.com,1,1,2.50
+7,David Williams,davidwilliams@example.com,1,1,2.25
+4,Alice Smith,alicesmith@example.com,1,1,2.00
+3,Bob Smith,bobsmith@example.com,1,1,1.75
+5,Michael Johnson,michaeljohnson@example.com,1,1,1.50
+10,Lauren Jones,laurenjones@example.com,1,1,1.00

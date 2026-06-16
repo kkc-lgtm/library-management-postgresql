@@ -1,0 +1,11 @@
+book_id,title,category,total_copies,available_copies,borrowed_or_reserved_copies,inventory_status
+4,Pride and Prejudice,Romance,2,2,0,available
+3,1984,Science Fiction,4,3,1,available
+10,The Lord of the Rings,Fantasy,6,3,3,available
+6,The Hobbit,Fantasy,4,4,0,available
+9,The Hunger Games,Science Fiction,5,5,0,available
+7,The Da Vinci Code,Thriller,6,6,0,available
+8,The Girl with the Dragon Tattoo,CrimeFiction,3,1,2,low_availability
+2,To Kill a Mockingbird,Fiction,3,1,2,low_availability
+1,The Great Gatsby,Fiction,5,2,3,low_availability
+5,The Catcher in the Rye,Fiction,3,0,3,out_of_stock
